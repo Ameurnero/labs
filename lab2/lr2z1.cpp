@@ -25,20 +25,20 @@ int binarySearch(int* arr, int length, int target) {
     int right = length - 1;
 
     while (left <= right) {
-        // Безопасное вычисление середины (защита от переполнения int)
+       
         int mid = left + (right - left) / 2;
 
         if (arr[mid] == target) {
-            return mid; // Элемент найден
+            return mid; 
         }
         if (arr[mid] < target) {
-            left = mid + 1; // Ищем в правой половине
+            left = mid + 1; 
         } else {
-            right = mid - 1; // Ищем в левой половине
+            right = mid - 1; 
         }
     }
 
-    return -1; // Элемента нет в массиве
+    return -1; 
 }
 
 int main(){
@@ -70,7 +70,7 @@ int main(){
     }
     cout << endl;
 
-    // 2. Запрашиваем искомый элемент
+    
     int target;
     cout << "Введите число для поиска: ";
     if (!(cin >> target)) {
@@ -79,7 +79,7 @@ int main(){
         return 1;
     }
 
-    // 3. Выполняем бинарный поиск
+    
     int resultIndex = binarySearch(arr, n, target);
 
     if (resultIndex != -1) {
